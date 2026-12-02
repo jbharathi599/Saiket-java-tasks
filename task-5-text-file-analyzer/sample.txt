@@ -1,0 +1,6 @@
+Java is a popular programming language.
+It is used to build web applications, mobile apps and many other things.
+
+Learning Java takes practice. The more programs you write, the better you get.
+File handling in Java is easy once you understand streams and exceptions.
+Practice every day and keep building small projects.
